@@ -1,0 +1,11 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "name": "EuroStandings",
+  "description": "Live European football standings, official 7-rulebook tiebreakers, 36-club UCL/UEL Top-8/Top-24 cutoffs, UEFA 5-year coefficients, 30-year archives, and Monte Carlo projections across 10 non-PL European competitions.",
+  "websiteUrl": "https://www.eurostandings.com",
+  "endpoint": "https://www.eurostandings.com/mcp",
+  "transport": "streamable-http",
+  "maintainers": [
+    "ticklayer"
+  ]
+}
