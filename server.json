@@ -1,8 +1,8 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.eurostandings/eurostandings",
   "title": "EuroStandings \u2014 Live European Football Standings (10 Non-PL Competitions)",
-  "description": "Independent live standings, official 7-rulebook federation tiebreakers, 36-club UCL/UEL Top-8 & Top-24 cutoffs, UEFA 5-year coefficients, 30-year archives, and Monte Carlo projections across 10 non-PL European football competitions.",
+  "description": "Live European football standings, tiebreakers, UEFA coefficients & archives (10 competitions).",
   "version": "1.0.0",
   "websiteUrl": "https://www.eurostandings.com",
   "repository": {
